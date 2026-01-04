@@ -278,7 +278,7 @@ export default function App() {
                 return
             }
             
-            // Ctrl+D 复制
+            // Ctrl+D 复制 
             if (e.ctrlKey && e.key === 'd') {
                 if (activeObject && activeObject !== overlayRef.current) {
                     e.preventDefault()
